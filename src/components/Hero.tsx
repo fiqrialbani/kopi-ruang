@@ -76,7 +76,7 @@ export function Hero() {
             className="overflow-hidden rounded-2xl bg-beige"
           >
             <motion.img
-              src="/gallery/hero-garden.jpg"
+              src="/gallery/hero-garden.webp"
               alt="Interior Kopi Ruang yang terang dengan meja kayu oak, dinding plester krem, dan tanaman halaman"
               width={1152}
               height={864}
@@ -98,10 +98,10 @@ export function Hero() {
           >
             <div className="overflow-hidden rounded-[10px] bg-beige">
               <img
-                src="/gallery/hero-detail.jpg"
+                src="/gallery/hero-detail.webp"
                 alt="Cangkir keramik cappuccino buatan tangan di samping butter croissant di atas serbet linen"
-                width={864}
-                height={1152}
+                width={720}
+                height={960}
                 className="aspect-[3/4] w-full object-cover"
               />
             </div>

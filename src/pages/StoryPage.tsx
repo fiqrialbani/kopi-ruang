@@ -39,7 +39,7 @@ export function StoryPage({ onOpenReservation }: StoryPageProps) {
         >
           <div className="overflow-hidden rounded-2xl bg-beige">
             <img
-              src="/gallery/hero-garden.jpg"
+              src="/gallery/hero-garden.webp"
               alt="Interior Kopi Ruang bernuansa taman dengan meja kayu oak, dinding plester krem, dan tanaman pot"
               width={1152}
               height={864}
@@ -185,7 +185,7 @@ export function StoryPage({ onOpenReservation }: StoryPageProps) {
           >
             <div className="overflow-hidden rounded-2xl bg-beige">
               <img
-                src="/story/kitchen-bake.jpg"
+                src="/story/kitchen-bake.webp"
                 alt="Tangan pembuat roti berlumur tepung membentuk adonan sourdough di atas meja kayu oak"
                 width={864}
                 height={1152}

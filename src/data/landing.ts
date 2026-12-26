@@ -191,10 +191,10 @@ export const MENU_ITEMS: MenuItem[] = [
     note: 'Kue andalan',
     description:
       'Permukaan karamel kecokelatan dengan bagian tengah lembut dan creamy, disajikan sedikit dingin.',
-    image: '/products/menu-cake.jpg',
+    image: '/products/menu-cake.webp',
     alt: 'Sepotong Basque cheesecake madu bakar di atas piring keramik berbintik dengan garpu kecil',
-    width: 1152,
-    height: 864,
+    width: 800,
+    height: 600,
   },
 ];
 
@@ -213,7 +213,7 @@ export const FEATURED_MENU_ITEMS: MenuItem[] = FEATURED_MENU_IDS.map(
 export const ALL_GALLERY_ITEMS: GalleryItem[] = [
   {
     id: 'courtyard-room',
-    image: '/gallery/hero-garden.jpg',
+    image: '/gallery/hero-garden.webp',
     alt: 'Interior kafe bernuansa taman dengan meja kayu oak, dinding plester krem, dan tanaman pot',
     caption: 'Dinding krem hangat, kayu oak, dan tanaman di ruang utama.',
     category: 'Ruang',
@@ -242,12 +242,12 @@ export const ALL_GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'window-nook',
-    image: '/gallery/gallery-corner.jpg',
+    image: '/gallery/gallery-corner.webp',
     alt: 'Sudut duduk dekat jendela dengan bangku kayu, bantal linen krem, es kopi, dan taman di luar',
     caption: 'Cahaya sore di bangku jendela menghadap taman.',
     category: 'Ruang',
-    width: 1344,
-    height: 756,
+    width: 1200,
+    height: 675,
     layoutClass: 'md:col-span-7',
     aspectClass: 'aspect-[16/10]',
   },
@@ -280,12 +280,12 @@ export const ALL_GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'morning-table',
-    image: '/gallery/hero-detail.jpg',
+    image: '/gallery/hero-detail.webp',
     alt: 'Cangkir keramik krem berisi cappuccino di samping butter croissant di atas serbet linen',
     caption: 'Meja tenang yang disiapkan untuk pagi hari.',
     category: 'Pastry',
-    width: 864,
-    height: 1152,
+    width: 720,
+    height: 960,
     layoutClass: 'md:col-span-5 md:row-span-2',
     aspectClass: 'aspect-[4/5]',
   },

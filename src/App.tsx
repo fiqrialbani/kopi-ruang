@@ -82,7 +82,7 @@ function HomePage({ onOpenReservation }: HomePageProps) {
           >
             <div className="overflow-hidden rounded-2xl bg-sand/50">
               <img
-                src="/story/kitchen-bake.jpg"
+                src="/story/kitchen-bake.webp"
                 alt="Tangan pembuat roti berlumur tepung membentuk adonan sourdough di atas meja kayu oak"
                 width={864}
                 height={1152}
